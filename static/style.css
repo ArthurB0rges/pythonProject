@@ -89,6 +89,10 @@ time { font-variant-numeric: tabular-nums; }
 .mensagem.erro { color: #76281f; background: #fceae7; }
 .mensagem.sucesso { color: #13513c; background: #e0f2e9; }
 #feedback-eventos:empty { margin: 0; }
+#consulta-cep { border: 1px solid #d3dee6; border-radius: .4rem; margin: 0 0 1rem; min-width: 0; }
+#consulta-cep legend { font-weight: 600; }
+#cep { width: 10rem; margin-top: 0; }
+#resultado-cep:empty { margin: 0; }
 
 /* Aula 10 — A folha comum adapta os campos e a lista para telas estreitas. */
 @media (max-width: 48rem) {

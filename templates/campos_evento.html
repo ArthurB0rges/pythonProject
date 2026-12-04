@@ -14,3 +14,14 @@
         <input id="vagas" name="vagas" type="number" min="0" step="1" value="{{ dados.get('vagas', '') }}" required>
     </label>
 </div>
+<fieldset id="consulta-cep" hidden>
+    <legend>Encontrar local pelo CEP (opcional)</legend>
+    <p class="meta">Consulte o endereço no ViaCEP e use-o como ponto de partida. Complete o número e a sala no campo Local.</p>
+    <label for="cep">CEP do evento</label>
+    <div class="acoes">
+        <input id="cep" type="text" inputmode="numeric" maxlength="9" placeholder="01001-000" aria-describedby="resultado-cep">
+        <button id="buscar-cep" type="button" class="secundario">Consultar CEP</button>
+        <button id="usar-endereco" type="button" class="secundario" hidden>Usar endereço no local</button>
+    </div>
+    <p id="resultado-cep" role="status" aria-atomic="true"></p>
+</fieldset>

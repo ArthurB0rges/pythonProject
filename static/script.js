@@ -12,7 +12,7 @@ if (formCadastro) {
 const formEvento = document.getElementById("form-evento");
 if (formEvento) {
     const atualizar = document.getElementById("atualizar-lista");
-    const cadastrar = formEvento.querySelector("button");
+    const cadastrar = formEvento.querySelector('button[type="submit"]');
     const lista = document.getElementById("lista-eventos");
     const listaVazia = document.getElementById("lista-vazia");
     const modelo = document.getElementById("item-evento");

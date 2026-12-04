@@ -2,6 +2,16 @@
 
 Aplicação web para organizar eventos acadêmicos. O sistema permite criar uma conta, entrar, cadastrar e editar eventos, consultar os dados por uma API REST e controlar quem pode excluir registros.
 
+## Etapa 4 — API pública de CEP
+
+No cadastro ou na edição de eventos, informe um CEP (por exemplo, `01001-000`) e clique em **Consultar CEP**. A aplicação consulta o [ViaCEP](https://viacep.com.br/) por HTTPS e exibe logradouro, bairro, cidade e UF. Clique em **Usar endereço no local** para preencher o campo Local, depois complete o número e a sala antes de salvar o evento.
+
+A consulta é feita pelo navegador, sem chave de API ou nova dependência. O CEP é opcional e não é armazenado: o endereço escolhido é salvo no campo Local existente e aparece na lista completa de eventos. CEP inválido, inexistente ou falha na consulta geram mensagens na tela; o preenchimento manual continua disponível. Sem JavaScript, use o campo Local diretamente.
+
+Verificação automatizada: `node checks/cep.check.cjs`.
+
+O banco `instance/banco.db` é ignorado pelo Git e foi removido do índice com `git rm --cached instance/banco.db`, preservando o arquivo local. Esse comando não remove o banco de commits anteriores.
+
 ## O que o sistema faz
 
 - Cadastra, lista, edita e exclui eventos com nome, data, local e número de vagas.

@@ -37,7 +37,7 @@
         <form id="form-evento" method="post" action="{{ url_for('evento.index') }}"
               data-api="{{ url_for('api.listar') }}">
             {% include "campos_evento.html" %}
-            <button>Cadastrar</button>
+            <button type="submit">Cadastrar</button>
         </form>
     </section>
 
